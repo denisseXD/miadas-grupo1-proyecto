@@ -1,0 +1,4 @@
+no_publicar/
+.venv/
+.ipynb_checkpoints/
+__pycache__/
