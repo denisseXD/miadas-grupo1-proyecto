@@ -1,0 +1,50 @@
+flowchart TB
+    subgraph S1["1 · Comprensión del negocio"]
+        direction LR
+        Q["Definir la pregunta de negocio"] --> O["Objetivos y alcance<br/>Comparar taquilla y recepción"]
+    end
+
+    subgraph S2["2 · Comprensión de los datos"]
+        direction LR
+        M["Leer los tres archivos CSV<br/>movies_metadata · credits · keywords"] --> D["Inventario, diccionario de variables<br/>y diagrama de relación entre fuentes"]
+    end
+
+    subgraph S3["3 · Preparación de los datos"]
+        direction LR
+        R["Validar el ID y eliminar duplicados<br/>marco: una fila por película"]
+        R --> S["Muestra aleatoria y estratificada<br/>para revisión manual"]
+        R --> I["Integrar indicadores de créditos<br/>y palabras clave: movies_integrated"]
+        I --> L["Aplicar reglas de limpieza<br/>movies_clean: 45.433 películas"]
+        L --> F["Seleccionar finanzas utilizables<br/>fin: 5.304 películas"]
+        F --> A["Exigir nota válida y ≥ 50 votos<br/>analisis: 4.351 películas"]
+        L --> P["Registro de decisiones<br/>y diagrama de filtros"]
+    end
+
+    subgraph S4["4 · Análisis exploratorio"]
+        direction LR
+        X["Describir el catálogo y comparar<br/>taquilla, recuperación y recepción"]
+        X --> G["Histogramas, gráficos de dispersión,<br/>diagramas de caja y tablas de medianas"]
+        G --> H["Presupuesto y taquilla: Spearman 0,67<br/>Taquilla y nota: Spearman 0,06"]
+    end
+
+    subgraph S5["5 · Evaluación de la calidad"]
+        direction LR
+        V["Evaluar los datos para el uso previsto"] --> ISO["Tabla de indicadores<br/>ISO/IEC 25012"]
+        ISO --> C["Solo el 11,7 % del catálogo<br/>entra en el análisis financiero"]
+    end
+
+    subgraph S6["6 · Conclusiones y recomendaciones"]
+        direction LR
+        J["Relacionar los hallazgos con<br/>la pregunta de negocio"] --> REC["Guía para elegir comparables<br/>por género, duración y periodo"]
+    end
+
+    S1 --> S2 --> S3 --> S4 --> S5 --> S6
+
+    %% Azul: pasos y tablas de trabajo. Verde: artefactos. Ámbar: hallazgos.
+    classDef paso fill:#dbeafe,stroke:#2563eb,color:#172554
+    classDef artefacto fill:#dcfce7,stroke:#15803d,color:#14532d
+    classDef hallazgo fill:#fef3c7,stroke:#b45309,color:#78350f
+
+    class Q,M,R,I,L,F,A,X,V,J paso
+    class O,D,S,P,G,ISO,REC artefacto
+    class H,C hallazgo
