@@ -1,4 +1,4 @@
-#Análisis de rentabilidad y recepción del público en la industria cinematográfica
+# Análisis de rentabilidad y recepción del público en la industria cinematográfica
 
 · Módulo: Preparación, Recopilación y Análisis Exploratorio de Datos · MIADAS – UMSA
 
