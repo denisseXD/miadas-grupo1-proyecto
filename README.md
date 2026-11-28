@@ -1,12 +1,12 @@
-Análisis de rentabilidad y recepción del público en la industria cinematográfica
+#Análisis de rentabilidad y recepción del público en la industria cinematográfica
 
 · Módulo: Preparación, Recopilación y Análisis Exploratorio de Datos · MIADAS – UMSA
 
-##Grupo: 1 - Integrantes:
-1.Denisse Marin Ayala
-2.Dardo Gamarra Antequera
-3.Nelson De La Quintana
-4.Mauricio De La Quintana
+**Grupo: 1 - Integrantes:**
+1. Denisse Marin Ayala
+2. Dardo Gamarra Antequera
+3. Nelson De La Quintana
+4. Mauricio De La Quintana
 
 Conjunto de datos:
 Nombre: The Movies Dataset
